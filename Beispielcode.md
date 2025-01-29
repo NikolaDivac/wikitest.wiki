@@ -8,7 +8,7 @@
 <body>
     <h1>Willkommen zu meinem Gist</h1>
     <p>Dies ist eine einfache HTML-Seite, die in einem Gist gespeichert ist.</p>
-    <img src="https://postimg.cc/XBqzZtYN.png" alt="Mein Bild" width="300">
+    <img src="https://i.postimg.cc/Y0zKPHcF/fisch.png" alt="Mein Bild" width="300">
 </body>
 </html>
 <style>
